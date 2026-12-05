@@ -1,0 +1,290 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf7cfff;
+    color: #6a1b9a;
+}
+
+h1, h2, h3 {
+    font-family: Helvetica, sans-serif;
+}
+
+a {
+    transition: 0.2s ease;
+}
+
+
+
+header {
+    background-color: #ceb5a7ff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #6a1b9a;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6a1b9a;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #0078d4;
+}
+
+.nav-button {
+    background-color: #6a1b9a;
+    color: #eaf7cfff;
+    padding: 12px 24px;
+    border-radius: 6px;
+}
+
+.nav-button:hover {
+    background-color: #0078d4;
+    color: #eaf7cfff;
+}
+
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 85px 25px 100px;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.intro h1 {
+    font-size: 34px;
+    line-height: 1.2;
+    color: #6a1b9a;
+    margin-bottom: 25px;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.quick-play {
+    display: inline-block;
+    background-color: #6a1b9a;
+    color: #eaf7cfff;
+    text-decoration: none;
+    padding: 15px 45px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.quick-play:hover {
+    background-color: #0078d4;
+    transform: translateY(-2px);
+}
+
+
+
+.workout-plan {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 30px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.plan-description h2 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.plan-description h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    color: #6a1b9a;
+    margin-bottom: 25px;
+}
+
+.plan-description p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* WORKOUT TIPS */
+
+.workout-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tip {
+    display: grid;
+    grid-template-columns: 55px 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.tip-icon {
+    background-color: #ceb5a7ff;
+    color: #6a1b9a;
+    width: 55px;
+    height: 55px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.tip h3 {
+    font-size: 17px;
+    color: #6a1b9a;
+    margin: 0 0 12px;
+}
+
+.tip p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+footer {
+    background-color: #ceb5a7ff;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-brand .logo {
+    color: #6a1b9a;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-column a {
+    color: #6a1b9a;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    color: #0078d4;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 45px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #6a1b9a;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+
+@media screen and (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .intro {
+        padding: 60px 25px;
+    }
+
+    .intro h1 {
+        font-size: 27px;
+    }
+
+    .workout-plan {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 45px 25px 70px;
+    }
+
+    .plan-description h1 {
+        font-size: 28px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media screen and (max-width: 450px) {
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+}
